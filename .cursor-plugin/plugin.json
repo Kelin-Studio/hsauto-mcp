@@ -1,0 +1,15 @@
+{
+  "name": "hsauto",
+  "displayName": "HS Auto",
+  "version": "1.0.0",
+  "description": "New Dongfeng Chenglong and Foton Auman trucks and truck parts from Chongqing: search, compare, parts guides, export information, company check and quote request. No sign-in.",
+  "author": {
+    "name": "HS Auto",
+    "email": "sales@hsauto.net"
+  },
+  "homepage": "https://hsauto.net",
+  "repository": "https://github.com/Kelin-Studio/hsauto-mcp",
+  "license": "MIT",
+  "keywords": ["trucks", "dongfeng", "chenglong", "foton", "auman", "yuchai", "truck parts", "export", "mcp"],
+  "logo": "assets/logo.png"
+}

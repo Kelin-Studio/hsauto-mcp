@@ -1,0 +1,16 @@
+{
+  "name": "hsauto",
+  "description": "HS Auto, new Dongfeng Chenglong and Foton Auman trucks and truck parts for export from Chongqing",
+  "owner": {
+    "name": "HS Auto",
+    "email": "sales@hsauto.net",
+    "url": "https://hsauto.net"
+  },
+  "plugins": [
+    {
+      "name": "hsauto",
+      "source": "./",
+      "description": "Find and compare new Dongfeng Chenglong and Foton Auman trucks, read parts guides, get export information, check the company and send a quote request, in 12 languages"
+    }
+  ]
+}

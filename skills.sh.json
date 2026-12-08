@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "HS Auto",
+      "description": "Buying new Chinese trucks and parts: find the model, write the import brief, write the parts quote brief, over MCP, plus seven free local tools.",
+      "skills": ["hsauto", "truck-import-brief", "parts-quote-brief", "free-tools"]
+    }
+  ]
+}

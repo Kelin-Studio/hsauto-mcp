@@ -1,0 +1,41 @@
+{
+  "name": "hsauto-mcp",
+  "version": "1.0.0",
+  "description": "New Dongfeng Chenglong and Foton Auman trucks and truck parts quoted for export from Chongqing, in any MCP app. Remote server, no sign-in.",
+  "homepage": "https://hsauto.net",
+  "repository": "https://github.com/Kelin-Studio/hsauto-mcp",
+  "license": "MIT",
+  "author": "HS Auto <sales@hsauto.net>",
+  "type": "module",
+  "bin": {
+    "hsauto-mcp": "bin/hsauto-mcp.js"
+  },
+  "main": "src/registry.js",
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node bin/hsauto-mcp.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trucks",
+    "dongfeng",
+    "foton",
+    "vin",
+    "incoterms",
+    "hs-code",
+    "freight"
+  ]
+}

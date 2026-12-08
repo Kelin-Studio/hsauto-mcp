@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "hsauto": {
+      "type": "streamable-http",
+      "url": "https://hsauto.net/mcp"
+    }
+  }
+}

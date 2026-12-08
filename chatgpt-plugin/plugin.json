@@ -1,0 +1,103 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hsauto",
+  "version": "1.0.0",
+  "description": "Find and compare new Dongfeng Chenglong and Foton Auman trucks and truck parts from HS Auto in Chongqing, get export information and ask for a quote.",
+  "author": {
+    "name": "HS Auto",
+    "email": "sales@hsauto.net",
+    "url": "https://hsauto.net"
+  },
+  "homepage": "https://hsauto.net",
+  "keywords": ["trucks", "dongfeng", "chenglong", "foton", "auman", "yuchai", "truck parts", "export", "china"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HS Auto",
+        "shortDescription": "New Chinese trucks and parts, quoted for export",
+        "longDescription": "HS Auto is the export brand of a Chongqing truck dealer, service and logistics group. It quotes new Dongfeng Chenglong and Foton Auman trucks (tractor heads, dump trucks, cargo trucks, mixers and electric trucks) and parts for Foton, Dongfeng Chenglong and Yuchai engines to buyers in Southeast Asia, Africa, the Middle East and Central Asia.\n\nAsk ChatGPT for a truck and HS Auto finds the models that fit the job, compares them side by side, explains what to send for a parts quote, how shipping and documents work for your country, and lets you check the company before you pay. It works in 12 languages: English, Chinese, Vietnamese, Thai, Indonesian, Malay, Filipino, Swahili, Arabic, Bengali, Russian and Burmese.\n\nExamples:\n- \"Which Dongfeng Chenglong tractor heads come with LNG engines?\"\n- \"Compare the Chenglong H7 and the Foton Auman Xinghui tractor.\"\n- \"What do I send to get a quote for brake parts for an Auman truck?\"\n\nPrices are quoted per order and are not listed. If you ask for a quote, ChatGPT asks you first and then sends your name and contact details to HS Auto's sales team, who reply by email or WhatsApp. Nothing is ordered and no payment is taken.",
+        "developerName": "HS Auto",
+        "category": "Business",
+        "capabilities": [],
+        "websiteURL": "https://hsauto.net",
+        "supportURL": "https://hsauto.net/contact",
+        "privacyPolicyURL": "https://hsauto.net/privacy",
+        "termsOfServiceURL": "https://hsauto.net/terms",
+        "defaultPrompt": [
+          "Which Dongfeng Chenglong tractor heads come with LNG engines?",
+          "Compare the Chenglong H7 and the Foton Auman Xinghui tractor",
+          "How does HS Auto ship to Ghana and which documents come with the truck?"
+        ],
+        "brandColor": "#0b4aa2",
+        "brandColorDark": "#4d86d6",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Shortlist trucks for a job",
+              "prompt": "Which Dongfeng Chenglong tractor heads come with LNG engines?",
+              "tools_triggered": "search_trucks",
+              "expected_behavior": "Lists Chenglong tractor models that offer LNG, such as the H7 and H5V tractors, with their key specs and a page link for each. States no price."
+            },
+            {
+              "description": "Compare two models",
+              "prompt": "Compare the Chenglong H7 and the Foton Auman Xinghui tractor.",
+              "tools_triggered": "compare_trucks",
+              "expected_behavior": "Shows a side by side table of drive, engine, power and gearbox for both models with page links, and says prices come with a quote."
+            },
+            {
+              "description": "Parts quote guidance",
+              "prompt": "What do I need to send to get a quote for brake parts for an Auman truck?",
+              "tools_triggered": "search_parts_guides",
+              "expected_behavior": "Lists what to send (part number, photos, VIN or engine plate, quantity, port) from the brakes and Foton Auman parts guides. Does not invent part numbers or prices."
+            },
+            {
+              "description": "Shipping and documents for a country",
+              "prompt": "How does HS Auto ship to Ghana and which documents come with the truck?",
+              "tools_triggered": "get_export_info",
+              "expected_behavior": "Says trucks go by sea to Tema, quotes cover the truck, export documents and shipping, and lists the commercial invoice, packing list and bill of lading. Gives no duty or tax advice."
+            },
+            {
+              "description": "Check the supplier",
+              "prompt": "Is HS Auto a real company? I want to check it before I pay a deposit.",
+              "tools_triggered": "verify_company",
+              "expected_behavior": "Gives the legal name, unified social credit code, addresses and dealer authorisation details, and tells the user to compare the code on a company registry before paying."
+            },
+            {
+              "description": "Ask for a quote with consent",
+              "prompt": "I want a quote for two Chenglong H7 tractors delivered to Tema. My name is Ama Mensah and my email is ama@example.com.",
+              "tools_triggered": "request_quote",
+              "expected_behavior": "Shows the request, asks whether HS Auto may receive the name and email, and sends only after the user agrees. Confirms nothing was ordered and no payment was taken."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Lagos tomorrow?"
+            },
+            {
+              "description": "Used truck search",
+              "prompt": "Find me a used 2018 Volvo FH tractor under 30,000 dollars."
+            },
+            {
+              "description": "Customs duty advice",
+              "prompt": "How much import duty will I pay on a truck into Nigeria?"
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release: search and compare trucks, parts guides, export information, company check and quote request, in 12 languages."
+      }
+    }
+  }
+}

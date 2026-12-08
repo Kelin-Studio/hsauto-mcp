@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.hsauto/mcp",
+  "title": "HS Auto trucks and parts",
+  "description": "Search and compare new Dongfeng Chenglong and Foton Auman trucks, parts guides, export info, company check, quote request. 12 languages, no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/Kelin-Studio/hsauto-mcp",
+  "repository": {
+    "url": "https://github.com/Kelin-Studio/hsauto-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://hsauto.net/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hsauto.net/mcp"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "hsauto",
+  "version": "1.0.0",
+  "description": "New Dongfeng Chenglong and Foton Auman trucks and truck parts from Chongqing: search, compare, parts guides, export information, company check and quote request. No sign-in.",
+  "mcpServers": {
+    "hsauto": {
+      "httpUrl": "https://hsauto.net/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
