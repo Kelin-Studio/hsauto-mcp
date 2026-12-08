@@ -8,6 +8,7 @@ Works with ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor, VS Code and 
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/Kelin-Studio/hsauto-mcp)](https://github.com/Kelin-Studio/hsauto-mcp/releases)
+[![Glama](https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp/badge)](https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-net.hsauto%2Fmcp-0b4aa2)](https://registry.modelcontextprotocol.io/v0/servers?search=net.hsauto/mcp)
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=hsauto&config=eyJ1cmwiOiJodHRwczovL2hzYXV0by5uZXQvbWNwIn0=)
