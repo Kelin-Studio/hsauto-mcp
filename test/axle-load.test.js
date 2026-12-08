@@ -13,10 +13,16 @@ test("payload over the rear axle goes mostly to the rear", () => {
 });
 
 test("limits the user types are checked, none are built in", () => {
-  const r = axleLoad({ ...base, payload_kg: 5000, payload_cog_mm: 3000, rear_limit_kg: 5000 });
-  assert.equal(JSON.stringify(r.checks).includes("rear"), true);
+  // rear axle carries 5750 kg here, so a typed 5000 kg limit is exceeded by 750 kg
+  const r = axleLoad({ ...base, payload_kg: 5000, payload_cog_mm: 3000, rear_axle_limit_kg: 5000 });
+  assert.equal(r.checks.rear.ok, false);
+  assert.equal(r.checks.rear.margin_kg, -750);
+  // largest payload keeping the rear limit: (5000 - 2000) / 0.75 = 4000
+  assert.equal(r.max_payload_kg_at_this_position, 4000);
+  // with no limit typed there is nothing to check and no cap
   const none = axleLoad({ ...base, payload_kg: 5000, payload_cog_mm: 3000 });
-  assert.ok(!JSON.stringify(none.checks).includes("exceeds"));
+  assert.deepEqual(none.checks, {});
+  assert.equal(none.max_payload_kg_at_this_position, undefined);
 });
 
 test("a load position outside the wheelbase range still computes, a bad number does not", () => {
