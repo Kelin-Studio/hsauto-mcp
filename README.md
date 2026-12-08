@@ -13,6 +13,8 @@ Works with ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor, VS Code and 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=hsauto&config=eyJ1cmwiOiJodHRwczovL2hzYXV0by5uZXQvbWNwIn0=)
 [![Install in VS Code](https://img.shields.io/badge/VS%20Code-Install%20server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=hsauto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//hsauto.net/mcp%22%7D)
 
+<p align="center"><img src="assets/demo.gif" width="720" alt="Three questions answered from the live HS Auto server: LNG tractor heads, a company check and shipping to Ghana"></p>
+
 ## Install
 
 The server address is `https://hsauto.net/mcp` (no sign-in).
