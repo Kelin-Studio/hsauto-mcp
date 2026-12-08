@@ -36,6 +36,7 @@ Needs Node 20 or later and nothing else (no install step).
 - Tests: `node --test test/`
 - Server: `node bin/hsauto-mcp.js`
 - One tool: `node scripts/run.mjs unit_convert '{"value":1000,"from":"nm","to":"lbft"}'`
+- Hosted server, live: `node scripts/check-hosted.mjs` (read only; the quote tool is only run as a dry run)
 
 ## Rebuild a free tool
 
