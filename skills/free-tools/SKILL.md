@@ -7,7 +7,7 @@ description: Seven local helpers for truck importers, no server and no account. 
 
 These run on this computer. They call no server and need no key. Two ways to use them:
 
-1. As an MCP server: `npx -y hsauto-mcp` (tools appear as `vin_decode`, `incoterms_explain`, `landed_cost`,
+1. As an MCP server: `npx -y github:Kelin-Studio/hsauto-mcp` (tools appear as `vin_decode`, `incoterms_explain`, `landed_cost`,
    `axle_load`, `shipping_fit`, `unit_convert`, `hs_code_helper`).
 2. As a script, from this repo's root, when no MCP server is connected:
    `node scripts/run.mjs <tool> '<json arguments>'`, for example

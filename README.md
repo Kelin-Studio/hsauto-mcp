@@ -61,10 +61,10 @@ Install with `npx skills add Kelin-Studio/hsauto-mcp`:
 Seven small calculators and checkers for truck importers. They run on your machine, call no server and need no key. Add them next to the hosted server:
 
 ```
-claude mcp add hsauto-free -- npx -y hsauto-mcp
+claude mcp add hsauto-free -- npx -y github:Kelin-Studio/hsauto-mcp
 ```
 
-Any MCP app that runs a local command works the same way: command `npx`, arguments `-y hsauto-mcp`. Or clone this repo and run `node bin/hsauto-mcp.js`.
+Any MCP app that runs a local command works the same way: command `npx`, arguments `-y github:Kelin-Studio/hsauto-mcp`. Or clone this repo and run `node bin/hsauto-mcp.js`.
 
 | Tool | What it does |
 | --- | --- |

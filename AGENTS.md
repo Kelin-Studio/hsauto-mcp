@@ -10,7 +10,7 @@ Two things:
 1. Client configuration for the hosted HS Auto MCP server (`https://hsauto.net/mcp`, public, no sign-in): plugin
    manifests and three skills. The hosted server runs inside the HS Auto website, not here.
 2. Seven free tools that run on the user's machine, in `src/`: a small stdio MCP server with no dependencies
-   (`npx hsauto-mcp`, or `node bin/hsauto-mcp.js`).
+   (`npx -y github:Kelin-Studio/hsauto-mcp`, or `node bin/hsauto-mcp.js`).
 
 Layout:
 
