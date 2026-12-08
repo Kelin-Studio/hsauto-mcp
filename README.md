@@ -1,71 +1,82 @@
-# HS Auto
+<p align="center">
+  <a href="https://hsauto.net"><img src="assets/banner.png" alt="HS Auto, official MCP server" width="100%"></a>
+</p>
 
-<img src="assets/logo.png" width="72" alt="HS Auto logo" align="right">
+<h3 align="center">Chinese trucks and parts, inside your AI app</h3>
 
-HS Auto is the export brand of a Chongqing truck dealer, service and logistics group. This plugin puts it inside your AI app: ask for a truck, a comparison, how shipping and documents work for your country or what to send for a parts quote, and it answers from HS Auto's own pages in 12 languages. It covers new Dongfeng Chenglong and Foton Auman trucks and parts for Foton, Dongfeng Chenglong and Yuchai engines, for buyers in Southeast Asia, Africa, the Middle East and Central Asia.
+<p align="center">
+  Ask for a truck, a comparison, how shipping and documents work for your country, or what to send for a parts quote. HS Auto answers from its own pages in 12 languages: new Dongfeng Chenglong and Foton Auman trucks, and parts for Foton, Dongfeng Chenglong and Yuchai engines.
+</p>
 
-Works with ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor, VS Code and Cline. The hosted server needs no account, no key and nothing installed. The free tools run on your own machine.
+<p align="center">
+  <a href="docs/chatgpt.md"><img src="https://img.shields.io/badge/Add_to-ChatGPT-005496?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPk9wZW5BSTwvdGl0bGU+PHBhdGggZD0iTTIyLjI4MTkgOS44MjExYTUuOTg0NyA1Ljk4NDcgMCAwIDAtLjUxNTctNC45MTA4IDYuMDQ2MiA2LjA0NjIgMCAwIDAtNi41MDk4LTIuOUE2LjA2NTEgNi4wNjUxIDAgMCAwIDQuOTgwNyA0LjE4MThhNS45ODQ3IDUuOTg0NyAwIDAgMC0zLjk5NzcgMi45IDYuMDQ2MiA2LjA0NjIgMCAwIDAgLjc0MjcgNy4wOTY2IDUuOTggNS45OCAwIDAgMCAuNTExIDQuOTEwNyA2LjA1MSA2LjA1MSAwIDAgMCA2LjUxNDYgMi45MDAxQTUuOTg0NyA1Ljk4NDcgMCAwIDAgMTMuMjU5OSAyNGE2LjA1NTcgNi4wNTU3IDAgMCAwIDUuNzcxOC00LjIwNTggNS45ODk0IDUuOTg5NCAwIDAgMCAzLjk5NzctMi45MDAxIDYuMDU1NyA2LjA1NTcgMCAwIDAtLjc0NzUtNy4wNzI5em0tOS4wMjIgMTIuNjA4MWE0LjQ3NTUgNC40NzU1IDAgMCAxLTIuODc2NC0xLjA0MDhsLjE0MTktLjA4MDQgNC43NzgzLTIuNzU4MmEuNzk0OC43OTQ4IDAgMCAwIC4zOTI3LS42ODEzdi02LjczNjlsMi4wMiAxLjE2ODZhLjA3MS4wNzEgMCAwIDEgLjAzOC4wNTJ2NS41ODI2YTQuNTA0IDQuNTA0IDAgMCAxLTQuNDk0NSA0LjQ5NDR6bS05LjY2MDctNC4xMjU0YTQuNDcwOCA0LjQ3MDggMCAwIDEtLjUzNDYtMy4wMTM3bC4xNDIuMDg1MiA0Ljc4MyAyLjc1ODJhLjc3MTIuNzcxMiAwIDAgMCAuNzgwNiAwbDUuODQyOC0zLjM2ODV2Mi4zMzI0YS4wODA0LjA4MDQgMCAwIDEtLjAzMzIuMDYxNUw5Ljc0IDE5Ljk1MDJhNC40OTkyIDQuNDk5MiAwIDAgMS02LjE0MDgtMS42NDY0ek0yLjM0MDggNy44OTU2YTQuNDg1IDQuNDg1IDAgMCAxIDIuMzY1NS0xLjk3MjhWMTEuNmEuNzY2NC43NjY0IDAgMCAwIC4zODc5LjY3NjVsNS44MTQ0IDMuMzU0My0yLjAyMDEgMS4xNjg1YS4wNzU3LjA3NTcgMCAwIDEtLjA3MSAwbC00LjgzMDMtMi43ODY1QTQuNTA0IDQuNTA0IDAgMCAxIDIuMzQwOCA3Ljg3MnptMTYuNTk2MyAzLjg1NThMMTMuMTAzOCA4LjM2NCAxNS4xMTkyIDcuMmEuMDc1Ny4wNzU3IDAgMCAxIC4wNzEgMGw0LjgzMDMgMi43OTEzYTQuNDk0NCA0LjQ5NDQgMCAwIDEtLjY3NjUgOC4xMDQydi01LjY3NzJhLjc5Ljc5IDAgMCAwLS40MDctLjY2N3ptMi4wMTA3LTMuMDIzMWwtLjE0Mi0uMDg1Mi00Ljc3MzUtMi43ODE4YS43NzU5Ljc3NTkgMCAwIDAtLjc4NTQgMEw5LjQwOSA5LjIyOTdWNi44OTc0YS4wNjYyLjA2NjIgMCAwIDEgLjAyODQtLjA2MTVsNC44MzAzLTIuNzg2NmE0LjQ5OTIgNC40OTkyIDAgMCAxIDYuNjgwMiA0LjY2ek04LjMwNjUgMTIuODYzbC0yLjAyLTEuMTYzOGEuMDgwNC4wODA0IDAgMCAxLS4wMzgtLjA1NjdWNi4wNzQyYTQuNDk5MiA0LjQ5OTIgMCAwIDEgNy4zNzU3LTMuNDUzN2wtLjE0Mi4wODA1TDguNzA0IDUuNDU5YS43OTQ4Ljc5NDggMCAwIDAtLjM5MjcuNjgxM3ptMS4wOTc2LTIuMzY1NGwyLjYwMi0xLjQ5OTggMi42MDY5IDEuNDk5OHYyLjk5OTRsLTIuNTk3NCAxLjQ5OTctMi42MDY3LTEuNDk5N1oiLz48L3N2Zz4=" alt="Add to ChatGPT"></a>
+  <a href="docs/claude.md"><img src="https://img.shields.io/badge/Add_to-Claude-005496?style=for-the-badge&logo=claude&logoColor=white" alt="Add to Claude"></a>
+  <a href="https://cursor.com/install-mcp?name=hsauto&config=eyJ1cmwiOiJodHRwczovL2hzYXV0by5uZXQvbWNwIn0="><img src="https://img.shields.io/badge/Add_to-Cursor-005496?style=for-the-badge&logo=cursor&logoColor=white" alt="Add to Cursor"></a>
+  <a href="https://insiders.vscode.dev/redirect/mcp/install?name=hsauto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//hsauto.net/mcp%22%7D"><img src="https://img.shields.io/badge/Install_in-VS_Code-005496?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPlZpc3VhbCBTdHVkaW8gQ29kZTwvdGl0bGU+PHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg==" alt="Install in VS Code"></a>
+</p>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/Kelin-Studio/hsauto-mcp)](https://github.com/Kelin-Studio/hsauto-mcp/releases)
-[![Glama](https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp/badge)](https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp)
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-net.hsauto%2Fmcp-0b4aa2)](https://registry.modelcontextprotocol.io/v0/servers?search=net.hsauto/mcp)
+<p align="center">
+  <a href="https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp"><img src="https://glama.ai/mcp/servers/Kelin-Studio/hsauto-mcp/badges/score.svg" alt="Glama score"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=net.hsauto/mcp"><img src="https://img.shields.io/badge/MCP_Registry-net.hsauto%2Fmcp-005496" alt="Official MCP Registry"></a>
+  <a href="https://github.com/Kelin-Studio/hsauto-mcp/releases"><img src="https://img.shields.io/github/v/release/Kelin-Studio/hsauto-mcp?color=005496" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-005496" alt="MIT licence"></a>
+</p>
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=hsauto&config=eyJ1cmwiOiJodHRwczovL2hzYXV0by5uZXQvbWNwIn0=)
-[![Install in VS Code](https://img.shields.io/badge/VS%20Code-Install%20server-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=hsauto&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//hsauto.net/mcp%22%7D)
+<p align="center">
+  <a href="https://hsauto.net">Website</a> &nbsp;|&nbsp;
+  <a href="https://hsauto.net/developers">Developers</a> &nbsp;|&nbsp;
+  <a href="#install">Install</a> &nbsp;|&nbsp;
+  <a href="#free-tools">Free tools</a> &nbsp;|&nbsp;
+  <a href="#hosted-tools">Hosted tools</a>
+</p>
 
-<p align="center"><img src="assets/demo.gif" width="720" alt="Three questions answered from the live HS Auto server: LNG tractor heads, a company check and shipping to Ghana"></p>
+<p align="center">
+  <img src="assets/demo.gif" width="720" alt="Three questions answered from the live HS Auto server: LNG tractor heads, a company check and shipping to Ghana">
+</p>
 
 ## Install
 
-The server address is `https://hsauto.net/mcp` (no sign-in).
+Server address: `https://hsauto.net/mcp` &nbsp; No sign-in, no key.
 
 | App | How |
 | --- | --- |
-| ChatGPT | Settings > Apps > Advanced > Developer mode, create an app with the address, **No authentication**. [Steps](docs/chatgpt.md) |
-| Claude | Settings > Connectors > **Add custom connector**, paste the address. [Steps](docs/claude.md) |
-| Claude Code | The two commands below |
-| Codex | `codex mcp add hsauto --url https://hsauto.net/mcp`. [Steps](docs/codex.md) |
-| Gemini CLI | `gemini extensions install https://github.com/Kelin-Studio/hsauto-mcp --ref release` |
-| Cursor | The button above, or `.mcp.json` from this repo. [Steps](docs/cursor.md) |
-| VS Code and GitHub Copilot | The button above, or `.vscode/mcp.json`: `{"servers":{"hsauto":{"type":"http","url":"https://hsauto.net/mcp"}}}` |
-| Copilot Studio | Add a tool > **Model Context Protocol**, server URL `https://hsauto.net/mcp`, authentication **None** |
-| Cline and other MCP apps | Remote server URL `https://hsauto.net/mcp`. [Steps](docs/other-clients.md), or [llms-install.md](llms-install.md) |
-| Any Agent Plugins client | This repo is an [Agent Plugins](https://agent-plugins.org) package: `plugin.json` + `mcp.json` + `skills/` |
+| **ChatGPT** | Settings > Apps > Advanced > Developer mode, create an app with the address, **No authentication** |
+| **Claude** | Settings > Connectors > **Add custom connector**, paste the address |
+| **Claude Code** | `/plugin marketplace add Kelin-Studio/hsauto-mcp#release` then `/plugin install hsauto@hsauto` |
+| **Codex** | `codex mcp add hsauto --url https://hsauto.net/mcp` |
+| **Gemini CLI** | `gemini extensions install https://github.com/Kelin-Studio/hsauto-mcp --ref release` |
+| **Cursor** | The button above, or `.mcp.json` from this repo |
+| **VS Code / Copilot** | The button above, or `.vscode/mcp.json`: `{"servers":{"hsauto":{"type":"http","url":"https://hsauto.net/mcp"}}}` |
+| **Cline and other MCP apps** | Remote server URL `https://hsauto.net/mcp`, or follow [llms-install.md](llms-install.md) |
 
-Claude Code:
+<details>
+<summary><b>Step by step for each app</b></summary>
 
-```
-/plugin marketplace add Kelin-Studio/hsauto-mcp#release
-/plugin install hsauto@hsauto
-```
+- [ChatGPT](docs/chatgpt.md)
+- [Claude](docs/claude.md)
+- [Codex](docs/codex.md)
+- [Cursor](docs/cursor.md)
+- [Other MCP apps](docs/other-clients.md)
+
+</details>
 
 ## Try it
 
-- "Which Dongfeng Chenglong tractor heads come with LNG engines?"
-- "Compare the Chenglong H7 and the Foton Auman Xinghui tractor."
-- "What do I need to send to get a quote for brake parts for an Auman truck?"
-- "How does HS Auto ship to Ghana, and which documents come with the truck?"
-- "Is HS Auto a real company? I want to check before I pay a deposit."
+> "Which Dongfeng Chenglong tractor heads come with LNG engines?"
 
-## Skills
+> "Compare the Chenglong H7 and the Foton Auman Xinghui tractor."
 
-Install with `npx skills add Kelin-Studio/hsauto-mcp`:
+> "How does HS Auto ship to Ghana, and which documents come with the truck?"
 
-- `hsauto`: which tool to call for which question, and the rules (no prices, consent before sending).
-- `truck-import-brief`: turns "I need a truck from China" into a one-page importer's brief and a shortlist.
-- `parts-quote-brief`: identifies a part from the engine plate, VIN and old part number and writes the parts list for the quote.
+> "Is HS Auto a real company? I want to check before I pay a deposit."
 
+## Free tools
 
-## Free tools (run locally, no account)
+Seven calculators and checkers for truck importers. They run on your own machine: no account, no key, nothing sent anywhere.
 
-Seven small calculators and checkers for truck importers. They run on your machine, call no server and need no key. Add them next to the hosted server:
-
-```
+```sh
 claude mcp add hsauto-free -- npx -y github:Kelin-Studio/hsauto-mcp
 ```
-
-Any MCP app that runs a local command works the same way: command `npx`, arguments `-y github:Kelin-Studio/hsauto-mcp`. Or clone this repo and run `node bin/hsauto-mcp.js`.
 
 | Tool | What it does |
 | --- | --- |
@@ -77,48 +88,65 @@ Any MCP app that runs a local command works the same way: command `npx`, argumen
 | `unit_convert` | Torque, power, mass, length and volume: N·m to lb·ft, kW to hp or PS, kg to lb, mm to in, litres to US or imperial gallons |
 | `hs_code_helper` | The Harmonized System heading for a truck or a part from plain words or a code. Heading text only, no duty or tax figures |
 
-The code is plain ES modules with no dependencies, one file per tool in [`src/tools/`](src/tools), with tests in [`test/`](test). [AGENTS.md](AGENTS.md) says how to run, test and rebuild each one. They were rebuilt from public standards and specs, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Rebuilt from public standards and specs. Credits in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Hosted tools
 
-Every tool takes `lang`: `en`, `zh`, `vi`, `th`, `id`, `ms`, `tl`, `sw`, `ar`, `bn`, `ru` or `my`. The text comes from the website's own pages in that language.
+Every tool takes `lang`: `en`, `zh`, `vi`, `th`, `id`, `ms`, `tl`, `sw`, `ar`, `bn`, `ru` or `my`.
 
-| Tool | Writes | What it does |
-| --- | --- | --- |
-| `search_trucks` | no | Find models by type, maker, drive layout, fuel, horsepower or words; each result has key specs, availability and a page link |
-| `get_truck_model` | no | One model in full: key specs, versions, the maker's specification table, features, availability, right-hand-drive status, brochure links, FAQs |
-| `compare_trucks` | no | Two to four models side by side on their key specs and availability |
-| `search_parts_guides` | no | Guides for filters, fuel system, turbochargers, cooling, clutch and gearbox, brakes, suspension, electrical and cab parts, and for Foton, Dongfeng Chenglong and Yuchai parts: what to send for a quote, fitment, wear signs, part grades |
-| `get_export_info` | no | Ports and shipping methods, lead times, documents, payment terms, right-hand drive, and the market page for a country |
-| `verify_company` | no | The facts HS Auto publishes about the company: legal name in Chinese and English, unified social credit code, addresses, dealer authorisation numbers and dates, ISO 9001 |
-| `request_quote` | yes | Sends a quote request to HS Auto's sales team, the same request as the website's quote form. Needs the buyer's consent; `dry_run` previews it |
+| Tool | Sign-in | Writes | What it does |
+| --- | :---: | :---: | --- |
+| `search_trucks` | no | no | Find models by type, maker, drive layout, fuel, horsepower or words; each result has key specs, availability and a page link |
+| `get_truck_model` | no | no | One model in full: key specs, versions, the maker's specification table, features, availability, right-hand-drive status, brochure links, FAQs |
+| `compare_trucks` | no | no | Two to four models side by side on their key specs and availability |
+| `search_parts_guides` | no | no | Guides for filters, fuel system, turbochargers, cooling, clutch and gearbox, brakes, suspension, electrical and cab parts: what to send for a quote, fitment, wear signs, part grades |
+| `get_export_info` | no | no | Ports and shipping methods, lead times, documents, payment terms, right-hand drive, and the market page for a country |
+| `verify_company` | no | no | The facts HS Auto publishes about the company: legal names, unified social credit code, addresses, dealer authorisations, ISO 9001 |
+| `request_quote` | no | yes | Sends a quote request to HS Auto's sales team, the same as the website's quote form. Needs the buyer's consent; `dry_run` previews it |
 
-What it deliberately does not do:
+HS Auto quotes each order, so no tool lists prices, looks up part numbers or takes payments. Replies come by email or WhatsApp within one working day.
 
-- **No prices.** HS Auto quotes each order, so no tool lists or estimates a price.
-- **No part number lookup.** The guides say what to send; parts are quoted from your part numbers, photos, VIN or engine plate.
-- **No orders or payments.** `request_quote` sends a request and nothing else. HS Auto replies by email or WhatsApp within one working day.
+## Skills
 
-`request_quote` is limited to 3 requests an hour per address and ignores a repeat of the same request within an hour.
+Install with `npx skills add Kelin-Studio/hsauto-mcp`.
 
-## Privacy and access
+| Skill | What it does |
+| --- | --- |
+| `hsauto` | Which tool to call for which question, and the rules (no prices, consent before sending) |
+| `truck-import-brief` | Turns "I need a truck from China" into a one-page importer's brief and a shortlist |
+| `parts-quote-brief` | Identifies a part from the engine plate, VIN and old part number and writes the parts list for the quote |
 
-The hosted server needs no sign-in and stores nothing about you. Every tool is read-only except `request_quote`, which sends the name and contact details you give it to HS Auto's sales team, only after you agree, and orders nothing. Privacy policy: https://hsauto.net/privacy
+## <a id="privacy"></a>Privacy and access
 
-## Versions and development
+The hosted server needs no sign-in and stores nothing about you. Every tool is read-only except `request_quote`, which sends the name and contact details you give it to HS Auto's sales team, only after you agree, and orders nothing. [Privacy policy](https://hsauto.net/privacy).
 
-`main` is the working branch. `release` holds the latest tagged release; the Claude Code marketplace and the Gemini CLI extension install from it. Releases are listed under [Releases](https://github.com/Kelin-Studio/hsauto-mcp/releases).
+## Development
 
-## Links
+`main` is the working branch. `release` holds the latest tagged release, which the Claude Code marketplace and the Gemini CLI extension install from.
 
-- Site: https://hsauto.net
-- Developers page: https://hsauto.net/developers
-- For agents: [AGENTS.md](AGENTS.md), [llms-install.md](llms-install.md), https://hsauto.net/llms.txt, https://hsauto.net/agents.md
-- Server card: https://hsauto.net/.well-known/mcp/server-card.json
-- Every page has a markdown copy: add `.md`, for example https://hsauto.net/trucks/chenglong/h7.md
-- MCP Registry name: `net.hsauto/mcp`
-- ChatGPT app package: [`chatgpt-plugin/`](chatgpt-plugin/)
-- Contact: sales@hsauto.net
-- Licence: [MIT](LICENSE). Third party code: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+```sh
+git clone https://github.com/Kelin-Studio/hsauto-mcp && cd hsauto-mcp
+node --test test/
+```
 
-The hosted server runs inside the HS Auto website. This repo holds the client configuration, skills, plugin manifests and the free local tools.
+For agents: [AGENTS.md](AGENTS.md) and [llms-install.md](llms-install.md). Issues and pull requests are welcome.
+
+---
+
+<p align="center">
+  <a href="https://www.kelin.studio"><img src="assets/footer.png" alt="Kelin Studio, official MCP servers, built in Singapore" width="100%"></a>
+</p>
+
+<p align="center">
+  <b>HS Auto</b> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/volumet-mcp">Volumet</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/chatfairy-mcp">ChatFairy</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/kelin-mcp">Kelin Studio</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/makanbox-mcp">Makan Box</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/nus-mcp">NUS Maps</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a>
+</p>
+
+<p align="center">
+  <sub>MIT licence. Built by <a href="https://www.kelin.studio">Kelin Studio</a> in Singapore.</sub>
+</p>
